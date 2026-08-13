@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birth Certificate</title>
+</head>
+
+<body>
+
+    <h1>Birth Certificate Application</h1>
+    <h3>Please fill the birth details</h3>
+
+    <form>
+
+        <div>
+            <label for="childName">
+                Child Name
+                <span style="color:red;">*</span>:
+            </label>
+
+            <input type="text"
+                   id="childName"
+                   name="childName"
+                   required>
+        </div>
+
+        <br>
+
+        <div>
+            <label for="dob">
+                Date of Birth
+                <span style="color:red;">*</span>:
+            </label>
+
+            <input type="date"
+                   id="dob"
+                   name="dob"
+                   required>
+        </div>
+
+        <br>
+
+        <div>
+            <label>Gender:</label>
+
+            <input type="radio"
+                   id="male"
+                   name="gender"
+                   value="Male"
+                   required>
+
+            <label for="male">Male</label>
+
+            <input type="radio"
+                   id="female"
+                   name="gender"
+                   value="Female">
+
+            <label for="female">Female</label>
+        </div>
+
+        <br>
+
+        <div>
+            <label for="birthPlace">Place of Birth:</label>
+
+            <input type="text"
+                   id="birthPlace"
+                   name="birthPlace"
+                   required>
+        </div>
+
+        <br>
+
+        <div>
+            <label for="fatherName">Father Name:</label>
+
+            <input type="text"
+                   id="fatherName"
+                   name="fatherName"
+                   required>
+        </div>
+
+        <br>
+
+        <div>
+            <label for="motherName">Mother Name:</label>
+
+            <input type="text"
+                   id="motherName"
+                   name="motherName"
+                   required>
+        </div>
+
+        <br>
+
+        <div>
+            <label for="address">Permanent Address:</label>
+
+            <textarea id="address"
+                      name="address"
+                      required></textarea>
+        </div>
+
+        <br>
+
+        <div>
+            <label for="hospital">
+                Hospital Name:
+            </label>
+
+            <input type="text"
+                   id="hospital"
+                   name="hospital">
+        </div>
+
+        <br>
+
+        <div>
+            <label for="document">
+                Upload Hospital Document:
+            </label>
+
+            <input type="file"
+                   id="document"
+                   name="document"
+                   required>
+        </div>
+
+        <br>
+
+        <input type="submit" value="Submit Application">
+        <input type="reset" value="Clear">
+
+    </form>
+
+    <br>
+
+    <a href="index.html">Back to Home</a>
+
+</body>
+
+</html>
